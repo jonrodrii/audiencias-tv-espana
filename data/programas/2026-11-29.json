@@ -1,0 +1,75 @@
+{
+  "fecha": "2026-11-29",
+  "programas": [
+    {
+      "programa": "Elecciones: El analisis",
+      "cadena": "Antena 3",
+      "espectadores": 2611000,
+      "share": 19.8,
+      "rating": 5.5
+    },
+    {
+      "programa": "Elecciones: Cuenta atras",
+      "cadena": "Antena 3",
+      "espectadores": 2148000,
+      "share": 14.5,
+      "rating": 4.5
+    },
+    {
+      "programa": "Resultados rtve",
+      "cadena": "La 1",
+      "espectadores": 2121000,
+      "share": 13.2,
+      "rating": 4.5
+    },
+    {
+      "programa": "E29n",
+      "cadena": "La 1",
+      "espectadores": 1618000,
+      "share": 12.0,
+      "rating": 3.4
+    },
+    {
+      "programa": "Sondeo rtve",
+      "cadena": "La 1",
+      "espectadores": 1608000,
+      "share": 11.1,
+      "rating": 3.4
+    },
+    {
+      "programa": "Arv: Objetivo moncloa",
+      "cadena": "laSexta",
+      "espectadores": 1393000,
+      "share": 8.7,
+      "rating": 2.9
+    },
+    {
+      "programa": "Arv: Objetivo moncloa: Cuenta  atras",
+      "cadena": "laSexta",
+      "espectadores": 1259000,
+      "share": 9.8,
+      "rating": 2.6
+    },
+    {
+      "programa": "Multicine: En guerra con mi abuelo",
+      "cadena": "Antena 3",
+      "espectadores": 1054000,
+      "share": 10.9,
+      "rating": 2.2
+    },
+    {
+      "programa": "La ruleta de la suerte",
+      "cadena": "Antena 3",
+      "espectadores": 1040000,
+      "share": 14.2,
+      "rating": 2.2
+    },
+    {
+      "programa": "Multicine 2: Todo sobre mi padre",
+      "cadena": "Antena 3",
+      "espectadores": 956000,
+      "share": 9.0,
+      "rating": 2.0
+    }
+  ]
+}
