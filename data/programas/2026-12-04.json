@@ -1,0 +1,75 @@
+{
+  "fecha": "2026-12-04",
+  "programas": [
+    {
+      "programa": "Pasapalabra",
+      "cadena": "Antena 3",
+      "espectadores": 1564000,
+      "share": 17.6,
+      "rating": 3.3
+    },
+    {
+      "programa": "La ruleta de la suerte",
+      "cadena": "Antena 3",
+      "espectadores": 1458000,
+      "share": 22.4,
+      "rating": 3.1
+    },
+    {
+      "programa": "Sueños de libertad",
+      "cadena": "Antena 3",
+      "espectadores": 1157000,
+      "share": 14.1,
+      "rating": 2.4
+    },
+    {
+      "programa": "Aquí la Tierra",
+      "cadena": "La 1",
+      "espectadores": 1085000,
+      "share": 11.9,
+      "rating": 2.3
+    },
+    {
+      "programa": "Horizonte",
+      "cadena": "Cuatro",
+      "espectadores": 952000,
+      "share": 8.9,
+      "rating": 2.0
+    },
+    {
+      "programa": "La Voz: A punto de empezar",
+      "cadena": "Antena 3",
+      "espectadores": 915000,
+      "share": 8.4,
+      "rating": 1.9
+    },
+    {
+      "programa": "De Viernes",
+      "cadena": "Telecinco icono",
+      "espectadores": 888000,
+      "share": 14.2,
+      "rating": 1.9
+    },
+    {
+      "programa": "First dates",
+      "cadena": "Telecinco icono",
+      "espectadores": 878000,
+      "share": 8.2,
+      "rating": 1.8
+    },
+    {
+      "programa": "Allá tú",
+      "cadena": "Telecinco icono",
+      "espectadores": 878000,
+      "share": 10.0,
+      "rating": 1.8
+    },
+    {
+      "programa": "La Promesa",
+      "cadena": "La 1",
+      "espectadores": 856000,
+      "share": 11.6,
+      "rating": 1.8
+    }
+  ]
+}
