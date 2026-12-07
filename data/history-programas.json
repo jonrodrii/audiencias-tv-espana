@@ -24298,5 +24298,80 @@
         "rating": 1.8
       }
     ]
+  },
+  {
+    "fecha": "2026-12-06",
+    "programas": [
+      {
+        "programa": "La ruleta de la suerte",
+        "cadena": "Antena 3",
+        "espectadores": 1099000,
+        "share": 16.0,
+        "rating": 2.3
+      },
+      {
+        "programa": "Multicine: Navidad por contrato",
+        "cadena": "Antena 3",
+        "espectadores": 1013000,
+        "share": 11.2,
+        "rating": 2.1
+      },
+      {
+        "programa": "Película de la semana: La memoria de un asesino",
+        "cadena": "La 1",
+        "espectadores": 1004000,
+        "share": 10.0,
+        "rating": 2.1
+      },
+      {
+        "programa": "El secreto",
+        "cadena": "Antena 3",
+        "espectadores": 964000,
+        "share": 11.7,
+        "rating": 2.0
+      },
+      {
+        "programa": "Sesión de tarde: Grease",
+        "cadena": "La 1",
+        "espectadores": 895000,
+        "share": 9.9,
+        "rating": 1.9
+      },
+      {
+        "programa": "Multicine 2: Encontrando el amor en navidad",
+        "cadena": "Antena 3",
+        "espectadores": 868000,
+        "share": 9.6,
+        "rating": 1.8
+      },
+      {
+        "programa": "Multicine 3: Nieve de verano",
+        "cadena": "Antena 3",
+        "espectadores": 867000,
+        "share": 9.2,
+        "rating": 1.8
+      },
+      {
+        "programa": "Cosas nuestras",
+        "cadena": "La 1",
+        "espectadores": 836000,
+        "share": 8.9,
+        "rating": 1.8
+      },
+      {
+        "programa": "Sesión de tarde 2: Mamma mia!",
+        "cadena": "La 1",
+        "espectadores": 748000,
+        "share": 8.3,
+        "rating": 1.6
+      },
+      {
+        "programa": "Gh vip: Noche de confesiones",
+        "cadena": "Telecinco icono",
+        "espectadores": 741000,
+        "share": 10.2,
+        "rating": 1.6
+      }
+    ]
   }
 ]
