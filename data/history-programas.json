@@ -24523,5 +24523,80 @@
         "rating": 1.9
       }
     ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "programas": [
+      {
+        "programa": "Pasapalabra",
+        "cadena": "Antena 3",
+        "espectadores": 1554000,
+        "share": 16.0,
+        "rating": 3.3
+      },
+      {
+        "programa": "El Hormiguero",
+        "cadena": "Antena 3",
+        "espectadores": 1500000,
+        "share": 12.6,
+        "rating": 3.2
+      },
+      {
+        "programa": "La ruleta de la suerte",
+        "cadena": "Antena 3",
+        "espectadores": 1499000,
+        "share": 21.2,
+        "rating": 3.2
+      },
+      {
+        "programa": "La Revuelta: Estopa",
+        "cadena": "La 1",
+        "espectadores": 1369000,
+        "share": 11.9,
+        "rating": 2.9
+      },
+      {
+        "programa": "Aquí la Tierra",
+        "cadena": "La 1",
+        "espectadores": 1327000,
+        "share": 13.0,
+        "rating": 2.8
+      },
+      {
+        "programa": "Entrevista: Isabel Diaz Ayuso",
+        "cadena": "Cuatro",
+        "espectadores": 1258000,
+        "share": 10.4,
+        "rating": 2.6
+      },
+      {
+        "programa": "Horizonte: Avance",
+        "cadena": "Cuatro",
+        "espectadores": 1213000,
+        "share": 10.1,
+        "rating": 2.5
+      },
+      {
+        "programa": "Sueños de libertad",
+        "cadena": "Antena 3",
+        "espectadores": 1179000,
+        "share": 13.8,
+        "rating": 2.5
+      },
+      {
+        "programa": "Allá tú",
+        "cadena": "Telecinco icono",
+        "espectadores": 1114000,
+        "share": 11.5,
+        "rating": 2.3
+      },
+      {
+        "programa": "El perro andaluz by manu sanchez: Miguel angel revilla",
+        "cadena": "La 1",
+        "espectadores": 924000,
+        "share": 15.2,
+        "rating": 1.9
+      }
+    ]
   }
 ]
