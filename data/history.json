@@ -36561,5 +36561,118 @@
         "cuota": 0.0
       }
     ]
+  },
+  {
+    "fecha": "2026-12-20",
+    "canales": [
+      {
+        "cadena": "La 1",
+        "cuota": 11.2
+      },
+      {
+        "cadena": "Antena 3",
+        "cuota": 10.2
+      },
+      {
+        "cadena": "Telecinco",
+        "cuota": 7.0
+      },
+      {
+        "cadena": "Cuatro",
+        "cuota": 6.6
+      },
+      {
+        "cadena": "laSexta",
+        "cuota": 4.8
+      },
+      {
+        "cadena": "La Septima",
+        "cuota": 2.9
+      },
+      {
+        "cadena": "FDF",
+        "cuota": 2.3
+      },
+      {
+        "cadena": "La 2",
+        "cuota": 2.2
+      },
+      {
+        "cadena": "Neox",
+        "cuota": 1.9
+      },
+      {
+        "cadena": "Trece",
+        "cuota": 1.9
+      },
+      {
+        "cadena": "BeMad",
+        "cuota": 1.9
+      },
+      {
+        "cadena": "Energy",
+        "cuota": 1.7
+      },
+      {
+        "cadena": "DMAX",
+        "cuota": 1.7
+      },
+      {
+        "cadena": "Atreseries",
+        "cuota": 1.4
+      },
+      {
+        "cadena": "Veo7",
+        "cuota": 1.4
+      },
+      {
+        "cadena": "Canal 24 Horas",
+        "cuota": 1.2
+      },
+      {
+        "cadena": "DKiss",
+        "cuota": 1.1
+      },
+      {
+        "cadena": "Teledeporte",
+        "cuota": 1.0
+      },
+      {
+        "cadena": "Nova",
+        "cuota": 1.0
+      },
+      {
+        "cadena": "Divinity",
+        "cuota": 1.0
+      },
+      {
+        "cadena": "Mega",
+        "cuota": 1.0
+      },
+      {
+        "cadena": "Ten",
+        "cuota": 0.9
+      },
+      {
+        "cadena": "Boing",
+        "cuota": 0.8
+      },
+      {
+        "cadena": "Clan TVE",
+        "cuota": 0.7
+      },
+      {
+        "cadena": "Real Madrid TV",
+        "cuota": 0.7
+      },
+      {
+        "cadena": "Gol Television",
+        "cuota": 0.0
+      },
+      {
+        "cadena": "Paramount Network",
+        "cuota": 0.0
+      }
+    ]
   }
 ]
