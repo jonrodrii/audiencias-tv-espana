@@ -1,0 +1,75 @@
+{
+  "fecha": "2026-12-22",
+  "programas": [
+    {
+      "programa": "Loteria de navidad 2026",
+      "cadena": "La 1",
+      "espectadores": 1650000,
+      "share": 40.8,
+      "rating": 3.5
+    },
+    {
+      "programa": "Pasapalabra",
+      "cadena": "Antena 3",
+      "espectadores": 1601000,
+      "share": 16.5,
+      "rating": 3.4
+    },
+    {
+      "programa": "El Hormiguero",
+      "cadena": "Antena 3",
+      "espectadores": 1512000,
+      "share": 13.0,
+      "rating": 3.2
+    },
+    {
+      "programa": "La ruleta de la suerte",
+      "cadena": "Antena 3",
+      "espectadores": 1487000,
+      "share": 19.3,
+      "rating": 3.1
+    },
+    {
+      "programa": "Aquí la Tierra",
+      "cadena": "La 1",
+      "espectadores": 1295000,
+      "share": 13.0,
+      "rating": 2.7
+    },
+    {
+      "programa": "La Revuelta: Yolanda Ramos",
+      "cadena": "La 1",
+      "espectadores": 1278000,
+      "share": 11.2,
+      "rating": 2.7
+    },
+    {
+      "programa": "Sueños de libertad",
+      "cadena": "Antena 3",
+      "espectadores": 1201000,
+      "share": 13.5,
+      "rating": 2.5
+    },
+    {
+      "programa": "La hora de La 1",
+      "cadena": "La 1",
+      "espectadores": 1132000,
+      "share": 13.8,
+      "rating": 2.4
+    },
+    {
+      "programa": "Horizonte",
+      "cadena": "Cuatro",
+      "espectadores": 1112000,
+      "share": 9.5,
+      "rating": 2.3
+    },
+    {
+      "programa": "La Promesa",
+      "cadena": "La 1",
+      "espectadores": 939000,
+      "share": 11.7,
+      "rating": 2.0
+    }
+  ]
+}
