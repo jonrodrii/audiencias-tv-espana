@@ -1,0 +1,77 @@
+{
+  "fecha": "2026-12-27",
+  "franjas": [
+    {
+      "franja": "Madrugada",
+      "cuotas": {
+        "La 1": 5.2,
+        "La 2": 4.5,
+        "Antena 3": 1.8,
+        "Telecinco": 1.1,
+        "Cuatro": 3.1,
+        "laSexta": 1.7,
+        "Temáticas de pago": 20.0
+      }
+    },
+    {
+      "franja": "Mañana",
+      "cuotas": {
+        "La 1": 12.5,
+        "La 2": 2.7,
+        "Antena 3": 6.0,
+        "Telecinco": 6.0,
+        "Cuatro": 7.9,
+        "laSexta": 7.0,
+        "Temáticas de pago": 13.3
+      }
+    },
+    {
+      "franja": "Sobremesa",
+      "cuotas": {
+        "La 1": 12.3,
+        "La 2": 2.4,
+        "Antena 3": 15.7,
+        "Telecinco": 5.1,
+        "Cuatro": 7.9,
+        "laSexta": 4.6,
+        "Temáticas de pago": 13.2
+      }
+    },
+    {
+      "franja": "Tarde",
+      "cuotas": {
+        "La 1": 12.2,
+        "La 2": 2.7,
+        "Antena 3": 11.0,
+        "Telecinco": 7.8,
+        "Cuatro": 6.1,
+        "laSexta": 4.1,
+        "Temáticas de pago": 16.5
+      }
+    },
+    {
+      "franja": "Prime Time",
+      "cuotas": {
+        "La 1": 11.3,
+        "La 2": 3.4,
+        "Antena 3": 10.2,
+        "Telecinco": 7.2,
+        "Cuatro": 4.6,
+        "laSexta": 4.7,
+        "Temáticas de pago": 17.8
+      }
+    },
+    {
+      "franja": "Late Night",
+      "cuotas": {
+        "La 1": 7.4,
+        "La 2": 2.6,
+        "Antena 3": 10.7,
+        "Telecinco": 11.4,
+        "Cuatro": 4.9,
+        "laSexta": 4.8,
+        "Temáticas de pago": 16.5
+      }
+    }
+  ]
+}
