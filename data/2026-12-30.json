@@ -1,0 +1,113 @@
+{
+  "fecha": "2026-12-30",
+  "canales": [
+    {
+      "cadena": "Antena 3",
+      "cuota": 12.5
+    },
+    {
+      "cadena": "La 1",
+      "cuota": 11.5
+    },
+    {
+      "cadena": "Telecinco",
+      "cuota": 8.0
+    },
+    {
+      "cadena": "Cuatro",
+      "cuota": 6.6
+    },
+    {
+      "cadena": "laSexta",
+      "cuota": 5.2
+    },
+    {
+      "cadena": "La Septima",
+      "cuota": 3.4
+    },
+    {
+      "cadena": "La 2",
+      "cuota": 3.1
+    },
+    {
+      "cadena": "FDF",
+      "cuota": 2.4
+    },
+    {
+      "cadena": "Nova",
+      "cuota": 2.0
+    },
+    {
+      "cadena": "BeMad",
+      "cuota": 1.7
+    },
+    {
+      "cadena": "Neox",
+      "cuota": 1.6
+    },
+    {
+      "cadena": "Trece",
+      "cuota": 1.6
+    },
+    {
+      "cadena": "Energy",
+      "cuota": 1.6
+    },
+    {
+      "cadena": "DMAX",
+      "cuota": 1.6
+    },
+    {
+      "cadena": "Veo7",
+      "cuota": 1.4
+    },
+    {
+      "cadena": "Atreseries",
+      "cuota": 1.1
+    },
+    {
+      "cadena": "Clan TVE",
+      "cuota": 1.0
+    },
+    {
+      "cadena": "Canal 24 Horas",
+      "cuota": 1.0
+    },
+    {
+      "cadena": "Mega",
+      "cuota": 1.0
+    },
+    {
+      "cadena": "Divinity",
+      "cuota": 0.9
+    },
+    {
+      "cadena": "Ten",
+      "cuota": 0.9
+    },
+    {
+      "cadena": "Boing",
+      "cuota": 0.8
+    },
+    {
+      "cadena": "DKiss",
+      "cuota": 0.7
+    },
+    {
+      "cadena": "Teledeporte",
+      "cuota": 0.5
+    },
+    {
+      "cadena": "Real Madrid TV",
+      "cuota": 0.5
+    },
+    {
+      "cadena": "Gol Television",
+      "cuota": 0.0
+    },
+    {
+      "cadena": "Paramount Network",
+      "cuota": 0.0
+    }
+  ]
+}
